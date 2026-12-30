@@ -43,6 +43,8 @@ My career goal is to become a Network Engineer, with a strong foundation in netw
 - Visual Studio Code
 
 ## Portfolio Roadmap
+| [Nmap Localhost Network Reconnaissance](Ethical-Hacking/01-localhost-nmap-scan.md) | Completed |
+
 
 | Project | Status |
 |---|---|
